@@ -1,0 +1,7 @@
+DEFINE a 9
+PUSH a
+PUSH 7
++
+PUSH 23
+/
+PRINT
